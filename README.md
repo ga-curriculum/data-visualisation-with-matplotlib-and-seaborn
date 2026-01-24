@@ -67,7 +67,6 @@ This module focuses on:
 Good visualisation does not decorate analysis — it **clarifies it**.
 
 ---
-
 ## Why Visualisation Matters
 
 Visuals help answer questions such as:
@@ -78,6 +77,10 @@ Visuals help answer questions such as:
 - Does the statistical result “make sense” visually?
 
 A strong visual can **confirm**, **challenge**, or **refine** statistical conclusions.
+
+### Examples of Visual Support
+
+![Scatter plot with regression line](assets/images/Examples_Visual_Support.png)
 
 ---
 

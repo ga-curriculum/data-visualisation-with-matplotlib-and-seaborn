@@ -127,6 +127,8 @@ Using Seaborn, you can:
 
 Seaborn helps you focus on **insight**, not styling boilerplate.
 
+![Scatter plot with regression line](assets/images/statistical_visualisation.png)
+
 ---
 
 ## From Statistical Output to Visual Narrative
@@ -183,3 +185,45 @@ flowchart LR
   E --> F[Exported Visual Assets]
   F --> G[Clear, Ethical Communication]
 ```
+---
+## AI Reflection Prompt
+
+Before starting the lab, use an AI assistant of your choice and ask:
+
+> **“What makes a data visualisation misleading, even when the data itself is correct?”**
+
+As you review the response, reflect on:
+
+- How design choices influence interpretation  
+- Which risks you must actively avoid  
+- How clarity supports ethical communication  
+
+Keep these reflections in mind as you design and critique your charts in the lab.
+
+---
+
+## Wrap-Up Reflection
+
+- Why is visualisation a critical step after statistical analysis?  
+- How can visuals both support and distort analytical conclusions?  
+- What responsibilities do analysts have when presenting data visually?  
+- How does exporting and versioning visuals improve professional workflows?  
+
+---
+
+## Resources
+
+- **Matplotlib Documentation**  
+  https://matplotlib.org/stable/
+
+- **Seaborn Documentation**  
+  https://seaborn.pydata.org/
+
+- **Pandas User Guide — Visualization**  
+  https://pandas.pydata.org/docs/user_guide/visualization.html
+
+- **Data Visualization Best Practices**  
+  https://www.data-to-viz.com/
+
+- **Storytelling with Data**  
+  https://www.storytellingwithdata.com/

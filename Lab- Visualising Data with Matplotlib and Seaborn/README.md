@@ -41,7 +41,15 @@ Lab_Data_Visualization/
 │
 └── README.md
 ```
+## Contents
+- Starter notebook
+- Dataset used in the lab
+- `output/figures/` folder for saved charts
 
+## Notes
+Plots are saved to `output/figures` and the folder will be created automatically by the notebook.
+
+---
 ### Folder Descriptions
 
 **data/**  
